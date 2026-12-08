@@ -23,7 +23,10 @@ Team **ENGAGE**, University of Western Macedonia (UOWM), Department of Electrica
 ## Team
 | Name | Role |
 |---|---|
-| | Team leader |
-| | |
+|Christos Typou | Team leader |
+|Dionysis Golfinopoulos | Team Member|
+|Anastasios Portolos | Team Member|
+|Stefanos Stathopoulos | Team Member|
 
 Supervisor: 
+Malamati Louta
