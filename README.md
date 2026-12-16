@@ -18,7 +18,7 @@ Team **ENGAGE**, University of Western Macedonia (UOWM), Department of Electrica
 
 ## Hardware
 - BFMC kit: Raspberry Pi 5, STM32 Nucleo, sensors
-- Planned: NVIDIA Jetson Orin Nano + OAK-D Lite (ROS 2 over Ethernet)
+- **Planned (pending BFMC approval):** second Raspberry Pi 5 (16 GB) with Raspberry Pi AI HAT+ (Hailo-8, 26 TOPS) as the main driving computer, OAK-D Lite depth camera, 120° IMX219 side camera and VL53L0X ToF distance sensors (front and rear). Communication with the kit's Raspberry Pi over Ethernet using ROS 2.
 
 ## Team
 | Name | Role |
